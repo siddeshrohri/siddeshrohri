@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/dark.svg">
-  <img src="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/light.svg" width="100%" alt="Siddesh R Ohri. A year of moving insurance data at Aviva. Got a local AI to tag diversity reports. Now teaching a Raspberry Pi to catch bad 3D prints. Python, SQL, Airflow, AWS, Oracle, Java, C++, Django. Computer Science with AI at Leeds, final year. Open to data and ML roles from June 2027. Two racing cars lap a small circuit beside the text.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/light.svg?v=2" width="100%" alt="Siddesh R Ohri. A year of moving insurance data at Aviva. Got a local AI to tag diversity reports. Now teaching a Raspberry Pi to catch bad 3D prints. Python, SQL, Airflow, AWS, Oracle, Java, C++, Django. Computer Science with AI at Leeds, final year. Open to data and ML roles from June 2027. Two racing cars lap a small circuit beside the text.">
 </picture>
 
 I spent a year at Aviva moving insurance data. Then I spent a summer getting a 7B language model to read diversity reports and label them. The data behaved better.
