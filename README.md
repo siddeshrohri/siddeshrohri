@@ -1,20 +1,20 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/light.svg?v=2" width="100%" alt="Siddesh R Ohri. A year of moving insurance data at Aviva. Got a local AI to tag diversity reports. Now teaching a Raspberry Pi to catch bad 3D prints. Python, SQL, Airflow, AWS, Oracle, Java, C++, Django. Computer Science with AI at Leeds, final year. Open to data and ML roles from June 2027. Two racing cars lap a small circuit beside the text.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/siddeshrohri/siddeshrohri/main/light.svg?v=3" width="100%" alt="Siddesh R Ohri. One year building insurance data pipelines at Aviva. EDI Hub+: tagging diversity reports with a local language model. Smart Factory: detecting failed 3D prints on a Raspberry Pi. Tools: Python, SQL, Airflow, AWS, Oracle, Java. MEng Computer Science with AI, Leeds. Interests: Formula 1 and electric guitar. Open to data and ML roles from June 2027. Two racing cars lap a small circuit beside the text.">
 </picture>
 
-I spent a year at Aviva moving insurance data. Then I spent a summer getting a 7B language model to read diversity reports and label them. The data behaved better.
+I am a final-year MEng student in Computer Science with AI at the University of Leeds. I spent a year at Aviva building insurance data pipelines, then a summer getting a 7B language model to label diversity reports. The pipelines were the more predictable of the two.
 
-**Things I've built**
+**Projects**
 
-- [**EDI Hub+**](https://github.com/siddeshrohri/edi-hub-plus) reads diversity and inclusion reports, then tags and summarises them. I scored five open models on 22 questions about how ethically they were made, and OLMo-2 7B won. It runs on one machine and still hands out too many tags. The poster about it was a runner-up at Leeds.
-- **Smart Factory** is my MEng team's attempt to run 3D printers on less energy. My part is a Raspberry Pi that will run YOLO11n and stop a print when it goes wrong. Still in progress.
-- [**Microaggression detector**](https://github.com/siddeshrohri/Hackathon_Rose_Spiders) came out of a hackathon. Give it a message and it points at the words that could land badly.
+- [**EDI Hub+**](https://github.com/siddeshrohri/edi-hub-plus) reads diversity and inclusion reports, then tags and summarises them. I assessed five open models against 22 ethical sourcing criteria and chose OLMo-2 7B, which runs entirely on a local machine. Its main weakness is still assigning too many tags. The research poster was a runner-up at Leeds.
+- **Smart Factory** is my MEng group project, which aims to reduce the energy used by 3D printers. I am responsible for the Raspberry Pi that will run YOLO11n and stop a print when it fails. In progress.
+- [**Microaggression detector**](https://github.com/siddeshrohri/Hackathon_Rose_Spiders) was built with a team at a hackathon. It analyses a message and highlights the words that may cause offence.
 
-**Where I've worked**
+**Experience**
 
-- **Aviva**, data engineer for a year. I led seven people to automate a job that was being done by hand.
-- **University of Leeds**, AI research intern. That's where EDI Hub+ came from.
+- **Aviva**, data engineer (one-year placement). I built data pipelines and led a team of seven to automate a manual data process.
+- **University of Leeds**, AI research intern on EDI Hub+.
 - **ContexIQ**, AI intern.
 
-I finish in June 2027 and want to build data pipelines or ML systems for a living. If you have a job like that, [message me on LinkedIn](https://www.linkedin.com/in/siddeshrohri).
+I graduate in June 2027 and am looking for a role in data engineering or machine learning. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/siddeshrohri).
